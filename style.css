@@ -1,0 +1,93 @@
+.container{
+    background-color: rgb(41, 41, 153);
+    width: 400px;
+    height: 600px;
+    border-radius: 30px;
+    padding: 5px;
+    margin: auto;
+}
+
+.nivel{
+    display: flex;
+    justify-content: space-around;
+}
+.nivel h2{
+    background-color: rgb(206, 55, 93);
+    border-radius: 10px;
+    width: 110px;
+    align-items: center;
+    padding:5px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.nivel h1{
+    color: rgb(206, 55, 93);
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.section{
+    display: flex;
+    justify-content: space-around;
+}
+.section p{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.acoes button{
+    width: 400px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: rgb(29, 99, 230);
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.acoes-btn button{
+     width: 198px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: rgb(29, 99, 230);
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.btn:hover{
+    background-color: rgb(206, 55, 93);
+}
+
+.container2{
+    background-color: rgb(15, 15, 75);
+    padding: 20px;
+    border-radius: 20px;
+    height: 150px;
+    width: 300px;
+    margin: auto;
+}
+.bio{
+    color: whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.dano{
+    color: rgb(206, 55, 93);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.vida{
+    color: rgb(0, 165, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.linha{
+    width: auto;
+    color: rgb(206, 55, 93);
+    height: 30px;
+}
+.barratras{
+    background-color: rgb(23, 65, 255);
+    width: 400px;
+    height: 50px;
+    border-radius: 55px;
+}
+.barrafrente{
+    background-color: rgb(206, 55, 93);
+    width: 200px;
+    height: 50px;
+    border-radius: 55px;
+}
